@@ -1,0 +1,146 @@
+@import 'tailwindcss';
+
+@theme {
+  /* * COLORS */
+
+  /* Neutral */
+  --color-neutral-0: #ffffff;
+  --color-neutral-5: rgba(255, 255, 255, 0.8);
+  --color-neutral-10: rgba(255, 255, 255, 0.7);
+  --color-neutral-20: #f4f4f4;
+
+  /* Primary */
+  --color-primary-0: #0472da;
+  --color-primary-5: #045caf;
+  --color-primary-10: #02305b;
+  --color-primary-20: rgba(4, 92, 175, 0.25);
+
+  /* Secondary */
+  --color-secondary-0: #0097a2;
+
+  /* Gray */
+  --color-gray-0: #4d4d4d;
+  --color-gray-5: #b3b3b3;
+  --color-gray-10: #e3e3e3;
+
+  /* Black */
+  --color-black-0: #1b1a1a;
+
+  /* * TYPOGRAPHY */
+
+  --font-heading: Helvetica, Arial, sans-serif;
+  --font-body: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+
+  /* Desktop/Display */
+  --text-desktop-display-d1: 90px;
+  --text-desktop-display-d1--line-height: 88%;
+  --text-desktop-display-d1--letter-spacing: -2%;
+  --text-desktop-display-d1--font-weight: 400;
+
+  /* Desktop/Heading */
+  --text-desktop-heading-h1: 64px;
+  --text-desktop-heading-h1--line-height: 100%;
+  --text-desktop-heading-h1--letter-spacing: -2%;
+  --text-desktop-heading-h1--font-weight: 400;
+
+  /* Desktop/Body */
+  --text-desktop-body-b0: 32px;
+  --text-desktop-body-b0--line-height: 120%;
+  --text-desktop-body-b0--letter-spacing: 0%;
+  --text-desktop-body-b0--font-weight: 500;
+
+  --text-desktop-body-b1: 24px;
+  --text-desktop-body-b1--line-height: 120%;
+  --text-desktop-body-b1--letter-spacing: -2%;
+  --text-desktop-body-b1--font-weight: 500;
+
+  /* Desktop/Passage */
+  --text-desktop-passage-p0: 32px;
+  --text-desktop-passage-p0--line-height: 110%;
+  --text-desktop-passage-p0--letter-spacing: -2%;
+  --text-desktop-passage-p0--font-weight: 400;
+
+  --text-desktop-passage-p1: 24px;
+  --text-desktop-passage-p1--line-height: 110%;
+  --text-desktop-passage-p1--letter-spacing: -2%;
+  --text-desktop-passage-p1--font-weight: 400;
+
+  --text-desktop-passage-p2: 22px;
+  --text-desktop-passage-p2--line-height: 110%;
+  --text-desktop-passage-p2--letter-spacing: -2%;
+  --text-desktop-passage-p2--font-weight: 400;
+
+  --text-desktop-passage-p3: 18px;
+  --text-desktop-passage-p3--line-height: 110%;
+  --text-desktop-passage-p3--letter-spacing: -2%;
+  --text-desktop-passage-p3--font-weight: 400;
+
+  --text-desktop-passage-p3-loose: 18px;
+  --text-desktop-passage-p3-loose--line-height: 130%;
+  --text-desktop-passage-p3-loose--letter-spacing: 0%;
+  --text-desktop-passage-p3-loose--font-weight: 400;
+
+  /* Mobile/Display */
+  --text-mobile-display-d1: 32px;
+  --text-mobile-display-d1--line-height: 112%;
+  --text-mobile-display-d1--letter-spacing: -4%;
+  --text-mobile-display-d1--font-weight: 500;
+
+  /* Mobile/Heading */
+  --text-mobile-heading-h1: 28px;
+  --text-mobile-heading-h1--line-height: 100%;
+  --text-mobile-heading-h1--letter-spacing: -2%;
+  --text-mobile-heading-h1--font-weight: 400;
+
+  /* Mobile/Body */
+  --text-mobile-body-b1: 20px;
+  --text-mobile-body-b1--line-height: 120%;
+  --text-mobile-body-b1--letter-spacing: 0%;
+  --text-mobile-body-b1--font-weight: 500;
+
+  --text-mobile-body-b2: 18px;
+  --text-mobile-body-b2--line-height: 120%;
+  --text-mobile-body-b2--letter-spacing: -2%;
+  --text-mobile-body-b2--font-weight: 500;
+
+  /* Mobile/Passage */
+  --text-mobile-passage-p1: 18px;
+  --text-mobile-passage-p1--line-height: 110%;
+  --text-mobile-passage-p1--letter-spacing: -2%;
+  --text-mobile-passage-p1--font-weight: 400;
+
+  --text-mobile-passage-p2: 16px;
+  --text-mobile-passage-p2--line-height: 110%;
+  --text-mobile-passage-p2--letter-spacing: -2%;
+  --text-mobile-passage-p2--font-weight: 400;
+
+  --text-mobile-passage-p2-loose: 16px;
+  --text-mobile-passage-p2-loose--line-height: 130%;
+  --text-mobile-passage-p2-loose--letter-spacing: 0%;
+  --text-mobile-passage-p2-loose--font-weight: 400;
+
+  /* Label */
+  --text-label-l1: 16px;
+  --text-label-l1--line-height: 1.1;
+  --text-label-l1--letter-spacing: -0.32px;
+  --text-label-l1--font-weight: 400;
+}
+
+@layer utilities {
+  .scrollbar-hidden {
+    -ms-overflow-style: none; /* * For Internet Explorer 10+ */
+    scrollbar-width: none; /* * For Firefox */
+  }
+
+  .scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-normal);
+}
